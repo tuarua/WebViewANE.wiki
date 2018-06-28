@@ -13,7 +13,8 @@ bash get_dependencies.sh
 
 ````xml
 <extensions>
-<extensionID>com.tuarua.CommonDependencies</extensionID>
+    <extensionID>com.tuarua.WebViewANE</extensionID>
+    <extensionID>com.tuarua.CommonDependencies</extensionID>
 </extensions>
 `````
 
