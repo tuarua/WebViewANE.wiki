@@ -1,9 +1,15 @@
-### Prerequisites
+The Android version utilises the native WebView. 
+
+#### Prerequisites
 
 You will need
 
-- Powershell on Windows
+- PowerShell on Windows
 - [wget](http://rudix.org/packages/wget.html) on Mac
 - AIR 30
 
-The Android version utilises the native WebView. 
+#### The ANE + Dependencies
+From the Terminal cd into /example-mobile and run:
+````shell
+bash get_android_dependencies.sh
+`````
