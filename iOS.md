@@ -19,6 +19,25 @@ From the Terminal cd into /example-mobile and run:
 bash get_ios_dependencies.sh
 `````
 
+````xml
+<extensions>
+    <extensionID>com.tuarua.WebViewANE</extensionID>
+    ...
+</extensions>
+`````
+
+You will also need to include the following in your app manifest.
+
+````xml
+<InfoAdditions>
+    <![CDATA[
+        <key>MinimumOSVersion</key>
+        <string>9.0</string>
+        ...
+    ]]>
+</InfoAdditions>
+`````
+
 The iOS WebViewANE is written in Swift. We need to package the Swift libraries (along with a couple of dynamic frameworks) with our AIR app
 
 ![https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/frameworks-package.png](https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/frameworks-package.png)
