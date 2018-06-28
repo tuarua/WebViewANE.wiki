@@ -6,7 +6,7 @@ You will need:
 - AIR 30
 
 #### The ANE + Dependencies
-From the command line cd into /example and run:
+From the Terminal cd into /example and run:
 ````shell
 bash get_dependencies.sh
 `````
