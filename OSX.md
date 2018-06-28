@@ -11,6 +11,8 @@ From the Terminal cd into /example and run:
 bash get_dependencies.sh
 `````
 
+#### App.xml
+
 ````xml
 <extensions>
     <extensionID>com.tuarua.WebViewANE</extensionID>
