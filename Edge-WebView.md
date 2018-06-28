@@ -1,0 +1,1 @@
+Available from Version 1.7.0
