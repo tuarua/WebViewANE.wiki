@@ -16,6 +16,10 @@ bash get_dependencies.sh
 <extensionID>com.tuarua.CommonDependencies</extensionID>
 </extensions>
 `````
+
+CommonDependencies.ane contains required Swift libraries.
+Although it contains no callable functions we must declare it before all other ANEs.
+
 ````actionscript
 private var commonDependenciesANE:CommonDependencies = new CommonDependencies();
 `````
