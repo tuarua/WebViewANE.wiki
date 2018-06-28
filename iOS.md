@@ -1,3 +1,7 @@
+The iOS version utilises the native WKWebView.
+
+>N.B. You must use a **Mac** to build an **iOS** app using this ANE. Windows is **NOT** supported.
+
 #### Prerequisites
 
 You will need
@@ -6,12 +10,6 @@ You will need
 - Xcode 9.3
 - Xcode 9.1 for iOS Simulator
 - AIR 30
-
-## iOS
-
-The iOS version utilises the native WKWebView.
-
->N.B. You must use a **Mac** to build an **iOS** app using this ANE. Windows is **NOT** supported.
 
 #### The ANE + Dependencies
 From the Terminal cd into /example-mobile and run:
