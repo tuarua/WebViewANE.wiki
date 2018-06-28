@@ -19,5 +19,10 @@ From the Terminal cd into /example-mobile and run:
 bash get_ios_dependencies.sh
 `````
 
-This folder, ios_dependencies/device/Frameworks, must be packaged as part of your app when creating the ipa. How this is done will depend on the IDE you are using.
+The iOS WebViewANE is written in Swift. We need to package the Swift libraries (along with a couple of dynamic frameworks) with our AIR app
+
+![https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/frameworks-package.png](https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/frameworks-package.png)
+
 After the ipa is created unzip it and confirm there is a "Frameworks" folder in the root of the .app package.
+
+To find out more about writing Swift based ANEs see [FreSwift](https://github.com/tuarua/Swift-IOS-ANE)
