@@ -13,3 +13,13 @@ From the Terminal cd into /example-mobile and run:
 ````shell
 bash get_android_dependencies.sh
 `````
+
+#### App.xml
+
+````xml
+<extensions>
+    <extensionID>com.tuarua.WebViewANE</extensionID>
+    <extensionID>com.tuarua.frekotlin</extensionID>
+    ...
+</extensions>
+`````
