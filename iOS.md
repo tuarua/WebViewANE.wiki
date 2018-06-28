@@ -17,6 +17,8 @@ From the Terminal cd into /example-mobile and run:
 bash get_ios_dependencies.sh
 `````
 
+#### App.xml
+
 ````xml
 <extensions>
     <extensionID>com.tuarua.WebViewANE</extensionID>
