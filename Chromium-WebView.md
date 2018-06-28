@@ -13,7 +13,7 @@ From the command line cd into /example and run in PowerShell:
 PS get_dependencies.ps1
 `````
 
-##### Important!
+#### C# library files Important!
 * Download cef_binaries_x86.zip from the latest [release tag](https://github.com/tuarua/WebViewANE/releases)
 * Unzip the contents of cef_binaries_x86.zip into the bin folder of your AIRSDK. 
 * Copy the contents of the "c_sharp_libs_x86" folder into the bin folder of your AIRSDK. 
