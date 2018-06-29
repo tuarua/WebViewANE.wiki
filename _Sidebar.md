@@ -14,4 +14,4 @@ Configuring the ANE
 4. [[Android|Android]]
 ---
 
-[Troubleshooting|Troubleshooting]
+[[Troubleshooting|Troubleshooting]]
