@@ -1,3 +1,9 @@
+#### Url does not load in iOS or OSX
+
+Ensure you are using **https** urls. Apple enforces HSTS.
+
+***
+
 #### ADL crashes when I run on Windows
 
 Read the [wiki section](https://github.com/tuarua/WebViewANE/wiki/Chromium-WebView) carefully. 
