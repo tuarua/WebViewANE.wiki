@@ -14,9 +14,9 @@ PS get_dependencies.ps1
 `````
 
 #### C# library files Important!
-* Download cef_binaries_x86.zip from the latest [release tag](https://github.com/tuarua/WebViewANE/releases)
-* Unzip the contents of cef_binaries_x86.zip into the bin folder of your AIRSDK. 
-* Copy the contents of the "c_sharp_libs_x86" folder into the bin folder of your AIRSDK. 
+* Download **cef_binaries_x86.zi**p from the latest [release tag](https://github.com/tuarua/WebViewANE/releases)
+* Unzip the contents of **cef_binaries_x86.zip** into the bin folder of your AIRSDK. 
+* Copy the contents of the **c_sharp_libs_x86** folder into the bin folder of your AIRSDK. 
 
 The location of this will vary depending on your IDE. These dlls and other cef files need to reside in the folder where adl.exe is run from.
 * CEF was built with MS Visual Studio 2013. As such your machine (and user's machines) will need to have Microsoft Visual C++ 2013 Redistributable (x86) runtime installed.
