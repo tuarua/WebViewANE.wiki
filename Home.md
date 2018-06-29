@@ -11,4 +11,5 @@ The existing webkit used in HTMLLoader is very dated. StageWebView uses the syst
 | Engine | CefSharp | WPF WebView | WKWebView | WKWebView | Android WebView |
 | Print | Y | N/A | N/A | N/A | N/A |
 | Capture Bitmap | Y | N/A | Y | Y | Y |
-
+| JS->AS | Y | N/A | Y | Y | Y |
+| AS->JS | Y | N/A | Y | Y | Y |
