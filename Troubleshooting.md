@@ -51,7 +51,7 @@ Make sure you are building a **Captive Runtime** build. AIR packages don't suppo
 
 ***
 
-#### Is it possible to develop for Windows and use a Mac for this?
+#### Is it possible to develop for Windows and use OSX to create a MAC app?
 No. Use a Windows PC or install Windows on your mac.
 
 ***
