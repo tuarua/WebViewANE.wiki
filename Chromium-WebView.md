@@ -28,12 +28,11 @@ https://www.microsoft.com/en-us/download/details.aspx?id=48145
 * This ANE also uses .NET 4.6 Framework. As such your machine (and user's machines) will need to have to have this installed.
 https://www.microsoft.com/en-us/download/details.aspx?id=48130
 
-
 When done your AIRSDK bin folder should look similar to this:
 
 ![https://raw.githubusercontent.com/wiki/tuarua/WebViewANE/images/bin-folder.png](https://raw.githubusercontent.com/wiki/tuarua/WebViewANE/images/bin-folder.png)
 
-##### Windows 64bit
+#### Windows 64bit
 
 AIR29 now includes 32bit and 64bit in the AIR SDK.
 However it appears adl.exe is 32bit only. Therefore when debugging use x86 version of the cef and cefsharp dlls.
