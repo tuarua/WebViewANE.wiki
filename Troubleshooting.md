@@ -23,5 +23,5 @@ N.B. It's a **very** advanced task.
 ##### When I use Flex I received error Variable com.tuarua.fre :: ANEError is not defined
 Flash Builder is quirky and buggy. Export a Release build before running debug.
 
-m##### I am not able 
+##### I am not able able to add the ANE(s) to my Flash builder project
 Make sure you are building a **Captive Runtime** build. AIR packages don't support ANEs.
