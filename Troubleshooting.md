@@ -56,6 +56,6 @@ No. Use a Windows PC or install Windows on your mac.
 
 ***
 
-#### Are Promises supported in JavaScript?**  
+#### Are Promises supported in JavaScript?
 No 
 
