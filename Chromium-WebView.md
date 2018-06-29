@@ -28,7 +28,10 @@ https://www.microsoft.com/en-us/download/details.aspx?id=48145
 * This ANE also uses .NET 4.6 Framework. As such your machine (and user's machines) will need to have to have this installed.
 https://www.microsoft.com/en-us/download/details.aspx?id=48130
 
-* For release builds, the cef_binaries_x86 and c_sharp_libs_x86 files need to be packaged in the same folder as your exe.  
+
+When done your AIRSDK bin folder should look similar to this:
+
+![https://raw.githubusercontent.com/wiki/tuarua/WebViewANE/images/bin-folder.png](https://raw.githubusercontent.com/wiki/tuarua/WebViewANE/images/bin-folder.png)
 
 ##### Windows 64bit
 
@@ -39,5 +42,7 @@ If you are using the 64bit version for release follow the above instructions rep
 
 #### Packaging for release
 It is highly recommended you package your app for release using an installer.  
+
+For release builds, the cef_binaries_x86 and c_sharp_libs_x86 files need to be packaged in the same folder as your exe.  
 
 Please see the [win_installer](https://github.com/tuarua/WebViewANE/blob/master/win_installer/README.md) folder for an example [Inno Setup](http://www.jrsoftware.org/isinfo.php) project which handles .NET 4.6 and MSV2015 dependencies.

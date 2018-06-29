@@ -1,3 +1,8 @@
+#### Can I overlay flash display objects over the webView?**  
+No. The webView is a native component which is rendered into the AIR window. It appears above the Flash display list. It is technically a separate window running it's own process.
+
+***
+
 #### Url does not load in iOS or OSX
 
 Ensure you are using **https** urls. Apple enforces HSTS.
@@ -50,3 +55,7 @@ Make sure you are building a **Captive Runtime** build. AIR packages don't suppo
 No. Use a Windows PC or install Windows on your mac.
 
 ***
+
+#### Are Promises supported in JavaScript?**  
+No 
+
