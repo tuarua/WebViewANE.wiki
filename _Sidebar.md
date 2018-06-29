@@ -15,3 +15,5 @@ Configuring the ANE
 ---
 
 [[Troubleshooting|Troubleshooting]]
+
+[[Javascript Binding|Javascript Binding]]
