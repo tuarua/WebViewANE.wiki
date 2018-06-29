@@ -43,3 +43,8 @@ Flash Builder is quirky and buggy. Export a Release build before running debug.
 
 #### I am not able  to add the ANE(s) to my Flash builder project
 Make sure you are building a **Captive Runtime** build. AIR packages don't support ANEs.
+
+***
+
+#### Is it possible to develop for Windows and use a Mac for this?
+Of course not.
