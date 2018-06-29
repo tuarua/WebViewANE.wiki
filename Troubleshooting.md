@@ -1,8 +1,6 @@
 ##### ADL crashes when I run on Windows
 
-***
-
-A: Read the [wiki section](https://github.com/tuarua/WebViewANE/wiki/Chromium-WebView) carefully. 
+Read the [wiki section](https://github.com/tuarua/WebViewANE/wiki/Chromium-WebView) carefully. 
 Make sure you copy all the dlls into your AIRSDK bin folder. 
 
 ***
