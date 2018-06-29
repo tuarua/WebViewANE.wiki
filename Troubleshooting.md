@@ -22,9 +22,11 @@ No. There is no reliable way to attach the webview processes to AIR child window
 
 ##### Why can't I play some mp4s using Windows Chromium version?
 H.264, the codec used with mp4, is a licensed proprietary codec from MPEG-LA.
+
 I am not able to build and distribute the ANE without being liable to pay them a licensing fee.
+
 You would need to recompile Chromium Embedded Framework with (appropriate flags set) from source and then apply that on top of CefSharp.
-N.B. It's a **very** advanced task.
+> N.B. It's a **very** advanced task.
 
 ***
 
