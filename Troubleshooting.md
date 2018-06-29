@@ -13,6 +13,8 @@ eg.
 
 `webView.visible = false;`
 
+***
+
 ##### Are multiple AIR windows supported?
 No. There is no reliable way to attach the webview processes to AIR child windows.
 
