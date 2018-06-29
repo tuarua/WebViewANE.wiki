@@ -14,7 +14,7 @@ The existing webkit used in HTMLLoader is very dated. StageWebView uses the syst
 | Load HTML| Y | N/A | Y | Y | Y |
 | Print | Y | N/A | N/A | N/A | N/A |
 | Print PDF | Y | N/A | N/A | N/A | N/A |
-| Clear cache | Y | N/A | Y | Y | Y |
+| Clear cache | Y | Y | Y | Y | Y |
 | Multi-tab | Y | N/A | Y | N/A | N/A |
 | Capture Bitmap | Y | N/A | Y | Y | Y |
 | JS->AS | Y | N/A | Y | Y | Y |
