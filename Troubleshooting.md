@@ -1,11 +1,11 @@
-##### ADL crashes when I run on Windows
+#### ADL crashes when I run on Windows
 
 Read the [wiki section](https://github.com/tuarua/WebViewANE/wiki/Chromium-WebView) carefully. 
 Make sure you copy all the dlls into your AIRSDK bin folder. 
 
 ***
 
-##### Can I run multiple WebViews?
+#### Can I run multiple WebViews?
 No. Only one instance of WebViewANE can be created and used.
 
 However, the view can be shown and hidden when not in use via the visible setter/getter
@@ -15,12 +15,12 @@ eg.
 
 ***
 
-##### Are multiple AIR windows supported?
+#### Are multiple AIR windows supported?
 No. There is no reliable way to attach the webview processes to AIR child windows.
 
 ***
 
-##### Why can't I play some mp4s using Windows Chromium version?
+#### Why can't I play some mp4s using Windows Chromium version?
 H.264, the codec used with mp4, is a licensed proprietary codec from MPEG-LA.
 
 I am not able to build and distribute the ANE without being liable to pay them a licensing fee.
@@ -30,10 +30,10 @@ You would need to recompile Chromium Embedded Framework with (appropriate flags 
 
 ***
 
-##### When I use Flex I received error Variable com.tuarua.fre :: ANEError is not defined
+#### When I use Flex I received error Variable com.tuarua.fre :: ANEError is not defined
 Flash Builder is quirky and buggy. Export a Release build before running debug.
 
 ***
 
-##### I am not able  to add the ANE(s) to my Flash builder project
+#### I am not able  to add the ANE(s) to my Flash builder project
 Make sure you are building a **Captive Runtime** build. AIR packages don't support ANEs.
