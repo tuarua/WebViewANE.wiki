@@ -1,4 +1,4 @@
-#### Can I overlay flash display objects over the webView?**  
+#### Can I overlay flash display objects over the webView?
 No. The webView is a native component which is rendered into the AIR window. It appears above the Flash display list. It is technically a separate window running it's own process.
 
 ***
