@@ -2,7 +2,11 @@
 
 The Windows Edge WebView utilises the [Modern WebView WPF](https://blogs.windows.com/msedgedev/2018/05/09/modern-webview-winforms-wpf-apps/#mh4ekgmTgRO7lpe2.97) version.
 
-It is still quite raw and doesn't have the feature set of CEF. The main benefits are:
+It is still quite raw and doesn't have the feature set of CEF. Please consider it a beta feature.
+
+Please see [Microsoft's known issues](https://github.com/Microsoft/WindowsCommunityToolkit/blob/master/docs/controls/WebView-known-issues.md) before opening an issue on the WebViewANE repo.
+
+The main benefits are:
 * support for AAC and H.264 codec
 * smaller dependency footprint (single dll of ~150KB)
 
