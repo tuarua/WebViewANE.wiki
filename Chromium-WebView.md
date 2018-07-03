@@ -8,7 +8,7 @@ You will need
 - AIR 30
 
 #### The ANE + Dependencies
-From the command line cd into /example and run in PowerShell:
+From the command line cd into /example-desktop-complete and run in PowerShell:
 ````shell
 PS get_dependencies.ps1
 `````
