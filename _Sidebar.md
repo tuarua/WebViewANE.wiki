@@ -14,6 +14,6 @@ Configuring the ANE
 4. [[Android|Android]]
 ---
 
-[[Troubleshooting|Troubleshooting]]
+[[Troubleshooting / FAQs|Troubleshooting---FAQs]]
 
 [[Javascript Binding|Javascript Binding]]
