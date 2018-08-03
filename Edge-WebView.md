@@ -32,8 +32,8 @@ The location of this will vary depending on your IDE. These dlls and other cef f
 * This ANE was built with MS Visual Studio 2015. As such your machine (and user's machines) will need to have Microsoft Visual C++ 2015 Redistributable (x86) runtime installed.
 https://www.microsoft.com/en-us/download/details.aspx?id=48145
 
-* This ANE also uses .NET 4.6 Framework. As such your machine (and user's machines) will need to have to have this installed.
-https://www.microsoft.com/en-us/download/details.aspx?id=48130
+* This ANE also uses .NET 4.6.2 Framework. As such your machine (and user's machines) will need to have to have this installed.
+https://support.microsoft.com/en-us/help/3151802/the-net-framework-4-6-2-web-installer-for-windows
 
 When done your AIRSDK bin folder should look similar to this:
 
@@ -51,4 +51,4 @@ It is highly recommended you package your app for release using an installer.
 
 For release builds, the c_sharp_libs_x86 files need to be packaged in the same folder as your exe.  
 
-Please see the [win_installer](https://github.com/tuarua/WebViewANE/blob/master/win_installer/README.md) folder for an example [Inno Setup](http://www.jrsoftware.org/isinfo.php) project which handles .NET 4.6 and MSV2015 dependencies.
+Please see the [win_installer](https://github.com/tuarua/WebViewANE/blob/master/win_installer/README.md) folder for an example [Inno Setup](http://www.jrsoftware.org/isinfo.php) project which handles .NET 4.6.2 and MSV2015 dependencies.
