@@ -23,7 +23,7 @@ The location of this will vary depending on your IDE. These dlls and other cef f
 * This ANE and CEF were built with MS Visual Studio 2015. As such your machine (and user's machines) will need to have Microsoft Visual C++ 2015 Redistributable (x86) runtime installed.
 https://www.microsoft.com/en-us/download/details.aspx?id=48145
 
-* This ANE also uses .NET 4.6.2 Framework. As such your machine (and user's machines) will need to have to have this installed.
+* This ANE also uses .NET 4.6.2 Framework. As such your machine (and user's machines) will need to have to have this (or greater) installed.
 https://support.microsoft.com/en-us/help/3151802/the-net-framework-4-6-2-web-installer-for-windows
 
 When done your AIRSDK bin folder should look similar to this:
