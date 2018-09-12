@@ -7,8 +7,9 @@ It is still quite raw and doesn't have the feature set of CEF. Please consider i
 Please see [Microsoft's known issues](https://github.com/Microsoft/WindowsCommunityToolkit/blob/master/docs/controls/WebView-known-issues.md) before opening an issue on the WebViewANE repo.
 
 The main benefits are:
-* support for AAC and H.264 codec
-* smaller dependency footprint (single dll of ~150KB)
+- support for AAC and H.264 codec
+- smaller dependency footprint (single dll of ~150KB)
+
 
 ### Prerequisites
 
@@ -20,9 +21,9 @@ You will need
 
 #### The ANE + Dependencies
 From the command line cd into /example-desktop-complete and run in PowerShell:
-````shell
+```shell
 PS get_dependencies.ps1
-`````
+```
 
 #### C# library files Important!
 * Copy the contents of the **c_sharp_libs_x86** folder into the bin folder of your AIRSDK. 
