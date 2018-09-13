@@ -7,7 +7,7 @@ Calls Javascript function passing 3 args. Javascript function returns an object 
      Actionscript Object
 
 
-````actionscript
+```actionscript
 webView.callJavascriptFunction("as_to_js",asToJsCallback,1,"a",77);
 
 public function asToJsCallback(jsResult:JavascriptResult):void {
@@ -19,8 +19,8 @@ public function asToJsCallback(jsResult:JavascriptResult):void {
     var testObject:* = jsResult.result;
     trace(testObject);`
 }
-`````
-````javascript
+```
+```javascript
 // function in HTML page
 function as_to_js(numberA, stringA, numberB) {
     var person = {
@@ -32,17 +32,17 @@ function as_to_js(numberA, stringA, numberB) {
     };
     return person;
 }
-`````
+```
 
 ### Example - Evaluate javascript
-````actionscript
+```actionscript
 // Set the body background to yellow. No result expected
 webView.evaluateJavascript('document.getElementsByTagName("body")[0].style.backgroundColor = "yellow";');
-`````
+```
 
 
 ### Example - Call Actionscript from Javascript
-````actionscript
+```actionscript
 // addcallback in ActionScript **BEFORE** .init() is called
 webView.addCallback("js_to_as", jsToAsCallback);
 
@@ -51,11 +51,28 @@ public function jsToAsCallback(asCallback:ActionscriptCallback):void {
    trace("asCallback.functionName", asCallback.functionName);
    trace("asCallback.callbackName", asCallback.callbackName);
 }
-`````
+```
 
-````javascript
+```javascript
 // JavaScript code
-var isCef = (navigator.vendor === "Google Inc.");
+const isCef = (navigator.vendor === "Google Inc.");
+const isEdge = /Edge/.test(navigator.userAgent);
+const webViewANEWrapper = {
+    postMessage: function (message) {
+        if (isCef) {
+            webViewANE.postMessage(message);
+        } else if (isEdge) {
+            window.external.notify(JSON.stringify(message));
+        } else {
+            window.webkit.messageHandlers.webViewANE.postMessage(message);
+        }
+    }
+};
+
+function getWebviewANE() {
+    return webViewANEWrapper;
+}
+
 document.addEventListener('DOMContentLoaded', function(){
     if (isCef) {
         // Important: CefSharp binding must now be performed async
@@ -66,15 +83,11 @@ document.addEventListener('DOMContentLoaded', function(){
         })();
     }
 });
-function getWebviewANE() { //WKWebView and CEF have different message posting methods. This resolves that.
-   return (isCef) ? webViewANE : window.webkit.messageHandlers.webViewANE;
-}
-
 var messageToPost = {
      'functionName': 'js_to_as',
      'callbackName': 'jsCallback',
      'args': [1, 'I am a string', false]
 };
 getWebviewANE().postMessage(messageToPost);
-`````
+```
 
