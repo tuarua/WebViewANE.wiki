@@ -9,16 +9,16 @@ The existing webkit used in HTMLLoader is very dated. StageWebView uses the syst
 || Windows Chromium | Windows EdgeView | OSX| iOS | Android |
 | ------| ------ | ------ | ------ | ------ | ------ |
 | Engine | [CefSharp WinForms](https://github.com/cefsharp/CefSharp) | [WPF WebView](https://docs.microsoft.com/en-us/windows/communitytoolkit/controls/wpf-winforms/webview) | [WKWebView](https://developer.apple.com/documentation/webkit/wkwebview) | [WKWebView](https://developer.apple.com/documentation/webkit/wkwebview) | [Android WebView](https://developer.android.com/reference/android/webkit/WebView) |
-| Load Web| Y | Y | Y | Y | Y |
-| Load Local Files| Y | Y | Y | Y | Y |
-| Load HTML| Y | Y | Y | Y | Y |
-| Print | Y | N/A | N/A | N/A | N/A |
-| Print PDF | Y | N/A | N/A | N/A | N/A |
-| Clear cache | Y | Y | Y | Y | Y |
-| Multi-tab | Y | N/A | Y | N/A | N/A |
-| Capture Bitmap | Y | N/A | Y | Y | Y |
-| JS->AS | Y | Y | Y | Y | Y |
-| AS->JS | Y | Y | Y | Y | Y |
-| Dev Tools | Y | N/A | Y | Y | Y |
-| Magnify | Y | N/A | Y | Y | Y |
-| History List| N/A | N/A | Y | Y | N/A |
+| Load Web|✓|✓|✓|✓|✓|
+| Load Local Files|✓|✓|✓|✓|✓|
+| Load HTML|✓|✓|✓|✓|✓|
+| Print |✓|||||
+| Print PDF|✓|||||
+| Clear cache |✓|✓|✓|✓|✓|
+| Multi-tab |✓||✓|||
+| Capture Bitmap|✓||✓|✓|✓|
+| JS->AS |✓|✓|✓|✓|✓|
+| AS->JS |✓|✓|✓|✓|✓|
+| Dev Tools |✓||✓|✓|✓|
+| Magnify |✓||✓|✓|✓|
+| History List|||✓|✓||
