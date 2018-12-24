@@ -7,9 +7,8 @@ The iOS version utilises the native WKWebView.
 You will need
 
 - [wget](http://rudix.org/packages/wget.html)
-- Xcode 9.3
-- Xcode 9.1 for iOS Simulator
-- AIR 30
+- Xcode 10.1
+- AIR 32
 
 #### The ANE + Dependencies
 From the Terminal cd into /example-mobile and run:
@@ -44,4 +43,8 @@ The iOS WebViewANE is written in Swift. We need to package the Swift libraries (
 
 After the ipa is created unzip it and confirm there is a "Frameworks" folder in the root of the .app package.
 
-To find out more about writing Swift based ANEs see [FreSwift](https://github.com/tuarua/Swift-IOS-ANE)
+### Modifications to the AIR SDK
+
+For iOS we need some additions to the AIRSDK. 
+
+Copy the files from **AIRSDK_additions** into the corresponding folders in your AIRSDK.
