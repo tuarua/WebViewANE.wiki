@@ -43,8 +43,8 @@ The iOS WebViewANE is written in Swift. We need to package the Swift libraries (
 
 After the ipa is created unzip it and confirm there is a "Frameworks" folder in the root of the .app package.
 
-### Modifications to the AIR SDK
+### Modifications to AIR SDK
 
-For iOS we need some additions to the AIRSDK. 
+We need to patch some files in AIR SDK. 
 
-Copy the files from **AIRSDK_additions** into the corresponding folders in your AIRSDK.
+Copy the files from **AIRSDK_patch** into the corresponding folders in your AIR SDK.
