@@ -16,7 +16,7 @@ bash get_dependencies.sh
 ````xml
 <extensions>
     <extensionID>com.tuarua.WebViewANE</extensionID>
-    <extensionID>com.tuarua.CommonDependencies</extensionID>
+    <extensionID>com.tuarua.FreSwift</extensionID>
 </extensions>
 `````
 
@@ -24,5 +24,5 @@ CommonDependencies.ane contains required Swift libraries.
 Although it contains no callable functions we must declare it before all other ANEs.
 
 ````actionscript
-private var commonDependenciesANE:CommonDependencies = new CommonDependencies();
+private var freSwiftANE:FreSwift = new FreSwift();
 `````
