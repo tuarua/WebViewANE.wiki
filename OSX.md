@@ -3,7 +3,7 @@
 You will need:
 
 - [wget](http://rudix.org/packages/wget.html)
-- AIR 30
+- AIR 32
 
 #### The ANE + Dependencies
 From the Terminal cd into /example and run:
