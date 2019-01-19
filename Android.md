@@ -6,7 +6,7 @@ You will need
 
 - PowerShell on Windows
 - [wget](http://rudix.org/packages/wget.html) on Mac
-- AIR 30
+- AIR 32
 
 #### The ANE + Dependencies
 From the Terminal cd into /example-mobile and run:
