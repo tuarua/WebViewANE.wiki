@@ -17,7 +17,7 @@ You will need
 
 - [Windows 10 April 2018 Update](https://aka.ms/edge17)
 - PowerShell on Windows
-- AIR 30
+- AIR 32
 
 #### The ANE + Dependencies
 From the command line cd into /example-desktop-complete and run in PowerShell:
