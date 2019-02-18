@@ -20,7 +20,7 @@ bash get_dependencies.sh
 </extensions>
 `````
 
-CommonDependencies.ane contains required Swift libraries.
+FreSwift.ane contains required Swift libraries.
 Although it contains no callable functions we must declare it before all other ANEs.
 
 ````actionscript
