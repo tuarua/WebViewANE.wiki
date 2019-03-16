@@ -20,6 +20,7 @@ bash get_android_dependencies.sh
 <extensions>
     <extensionID>com.tuarua.WebViewANE</extensionID>
     <extensionID>com.tuarua.frekotlin</extensionID>
+    <extensionID>com.google.code.gson.gson</extensionID>
     ...
 </extensions>
 `````
