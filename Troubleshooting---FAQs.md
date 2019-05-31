@@ -3,7 +3,7 @@ No. The webView is a native component which is rendered into the AIR window. It 
 
 ***
 
-#### Url does not load in iOS or OSX
+#### Url does not load in iOS or macOS
 
 Ensure you are using **https** urls. Apple enforces HSTS.
 
@@ -51,7 +51,7 @@ Make sure you are building a **Captive Runtime** build. AIR packages don't suppo
 
 ***
 
-#### Is it possible to develop for Windows and use OSX to create a MAC app?
+#### Is it possible to develop for Windows and use macOS to create a MAC app?
 No. Use a Windows PC or install Windows on your mac.
 
 ***
