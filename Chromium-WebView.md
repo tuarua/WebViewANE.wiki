@@ -5,13 +5,13 @@ The Windows version utilises the [CefSharp WinForms](https://github.com/cefsharp
 You will need
 
 - PowerShell on Windows
-- AIR 30
+- AIR 30 or higher
 
 #### The ANE + Dependencies
 From the command line cd into /example-desktop-complete and run in PowerShell:
-````shell
-PS get_dependencies.ps1
-`````
+```shell
+get_dependencies.ps1
+```
 
 #### C# library files Important!
 * Download **cef_binaries_x86.zi**p from the latest [release tag](https://github.com/tuarua/WebViewANE/releases)
