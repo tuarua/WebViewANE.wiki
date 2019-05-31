@@ -9,7 +9,7 @@ Configuring the ANE
 1. Windows
   - [[Chromium WebView|Chromium WebView]]
   - [[Edge WebView|Edge WebView]]
-2. [[macOS|OSX]]
+2. [[macOS|macOS]]
 3. [[iOS|iOS]]
 4. [[Android|Android]]
 ---
