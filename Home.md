@@ -6,7 +6,7 @@ The existing webkit used in HTMLLoader is very dated. StageWebView uses the syst
 
 ### Feature Comparison
 
-|| Windows Chromium | Windows EdgeView | OSX| iOS | Android |
+|| Windows Chromium | Windows EdgeView | macOS | iOS | Android |
 | ------| ------ | ------ | ------ | ------ | ------ |
 | Engine | [CefSharp WinForms](https://github.com/cefsharp/CefSharp) | [WPF WebView](https://docs.microsoft.com/en-us/windows/communitytoolkit/controls/wpf-winforms/webview) | [WKWebView](https://developer.apple.com/documentation/webkit/wkwebview) | [WKWebView](https://developer.apple.com/documentation/webkit/wkwebview) | [Android WebView](https://developer.android.com/reference/android/webkit/WebView) |
 | Load Web|✓|✓|✓|✓|✓|
