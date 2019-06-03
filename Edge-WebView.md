@@ -22,13 +22,14 @@ You will need
 #### The ANE + Dependencies
 From the command line cd into /example-desktop-complete and run in PowerShell:
 ```shell
-PS get_dependencies.ps1
+get_dependencies.ps1
 ```
 
 #### C# library files Important!
 
-C# and CefSharp binaries are now packaged inside the ANE. All previous versions of these **need to be deleted** from your AIRSDK if you upgrade to 2.5.0+.     
-FreSharp.ane is now a required dependency for Windows. 
+* C# and CefSharp binaries are now packaged inside the ANE. All previous versions of these **need to be deleted** from your AIRSDK if you upgrade to 2.5.0+.     
+
+* FreSharp.ane is now a required dependency for Windows. 
 
 * This ANE and CEF were built with MS Visual Studio 2015. As such your machine (and user's machines) will need to have Microsoft Visual C++ 2015 Redistributable (x86) runtime installed.
 https://www.microsoft.com/en-us/download/details.aspx?id=48145
