@@ -12,22 +12,22 @@ You will need
 
 #### The ANE + Dependencies
 From the Terminal cd into /example-mobile and run:
-````shell
+```shell
 bash get_ios_dependencies.sh
-`````
+```
 
 #### App.xml
 
-````xml
+```xml
 <extensions>
     <extensionID>com.tuarua.WebViewANE</extensionID>
     ...
 </extensions>
-`````
+```
 
 You will also need to include the following in your app manifest.
 
-````xml
+```xml
 <InfoAdditions>
     <![CDATA[
         <key>MinimumOSVersion</key>
@@ -35,7 +35,10 @@ You will also need to include the following in your app manifest.
         ...
     ]]>
 </InfoAdditions>
-`````
+```
+
+#### AIR 32 & 33
+You should use AIR 32 for iOS builds
 
 The iOS WebViewANE is written in Swift. We need to package the Swift libraries (along with a couple of dynamic frameworks) with our AIR app
 
