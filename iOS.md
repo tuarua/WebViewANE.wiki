@@ -40,6 +40,8 @@ You will also need to include the following in your app manifest.
 #### AIR 32 & 33
 You should use AIR 32 for iOS builds
 
+***
+
 The iOS WebViewANE is written in Swift. We need to package the Swift libraries (along with a couple of dynamic frameworks) with our AIR app
 
 ![https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/frameworks-package.png](https://raw.githubusercontent.com/wiki/tuarua/Firebase-ANE/images/frameworks-package.png)
