@@ -8,7 +8,7 @@ Calls Javascript function passing 3 args. Javascript function returns an object 
 
 
 ```actionscript
-webView.callJavascriptFunction("as_to_js",asToJsCallback,1,"a",77);
+webView.callJavascriptFunction("as_to_js", asToJsCallback, 1, "a", 77);
 
 public function asToJsCallback(jsResult:JavascriptResult):void {
     trace("asToJsCallback");
