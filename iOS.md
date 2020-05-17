@@ -6,9 +6,9 @@ The iOS version utilises the native WKWebView.
 
 You will need
 
-- [wget](http://rudix.org/packages/wget.html)
-- Xcode 10.1
-- AIR 32.0.0.103 or greater
+- wget on macOS via `brew install wget`
+- Xcode 11.3
+- AIR 33.0.2.338+
 
 #### The ANE + Dependencies
 From the Terminal cd into /example-mobile and run:
@@ -36,9 +36,6 @@ You will also need to include the following in your app manifest.
     ]]>
 </InfoAdditions>
 ```
-
-#### AIR 32 & 33
-You should use AIR 32 for iOS builds
 
 ***
 
