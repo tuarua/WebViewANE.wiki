@@ -22,15 +22,19 @@ public function asToJsCallback(jsResult:JavascriptResult):void {
 ```
 ```javascript
 // function in HTML page
-function as_to_js(numberA, stringA, numberB) {
-    var person = {
+const as_to_js = (numberA, stringA, numberB, obj) => {
+    console.log(numberA);
+    console.log(stringA);
+    console.log(numberB);
+    console.log(obj);
+    const person = {
         name: "Jim Cowart",
         response: {
             name: "Chattanooga",
             population: 167674
         }
     };
-    return person;
+    return isAndroidWebView ? person : JSON.stringify(person);
 }
 ```
 
@@ -55,12 +59,17 @@ public function jsToAsCallback(asCallback:ActionscriptCallback):void {
 
 ```javascript
 // JavaScript code
-const isCef = (navigator.vendor === "Google Inc.");
+const isAndroidWebView = /Android/.test(navigator.userAgent);
+const isChromium = !isAndroidWebView && navigator.vendor === "Google Inc.";
 const isEdge = /Edge/.test(navigator.userAgent);
+const isWebKit = !isAndroidWebView && !isChromium && !isEdge;
+
 const webViewANEWrapper = {
-    postMessage: function (message) {
-        if (isCef) {
+    postMessage: (message) => { // object
+        if (isChromium) {
             webViewANE.postMessage(message);
+        } else if (isAndroidWebView) {
+            webViewANE.postMessage(JSON.stringify(message));
         } else if (isEdge) {
             window.external.notify(JSON.stringify(message));
         } else {
@@ -69,25 +78,23 @@ const webViewANEWrapper = {
     }
 };
 
-function getWebviewANE() {
-    return webViewANEWrapper;
-}
-
 document.addEventListener('DOMContentLoaded', function(){
-    if (isCef) {
+    if (isChromium) {
         // Important: CefSharp binding must now be performed async
         (async () => {
-            await window.CefSharp.BindObjectAsync("webViewANE", "bound").then(function (res) {
-                 console.log("webViewANE bind success:", res.Success);
+            await window.CefSharp.BindObjectAsync("webViewANE", "bound").then((res) => {
+                if (res.Success) {
+                    button1.disabled = button2.disabled = false;
+                }
             });
         })();
     }
 });
-var messageToPost = {
-     'functionName': 'js_to_as',
-     'callbackName': 'jsCallback',
-     'args': [1, 'I am a string', false]
+const messageToPost = {
+    'functionName': 'js_to_as',
+    'callbackName': 'jsCallback',
+    'args': [1, 'I am a string , false]
 };
-getWebviewANE().postMessage(messageToPost);
+webViewANEWrapper.postMessage(messageToPost);
 ```
 
