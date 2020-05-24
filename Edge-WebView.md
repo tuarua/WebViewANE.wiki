@@ -14,7 +14,7 @@ Microsoft are in the process of replacing WebView with the Chromium based [WebVi
 WebView2 will **not**, repeat **not**, use the user's Edge Chromium browser. 
 
 It will come in 2 flavours:
-* Evergreen - Will use new _WebView2 Runtime & Installer_ (due Q4 2020). It will be **your** responsibility to ensure your installer checks for and installs this separate runtime.
+* Evergreen - Will use new [WebView2 Runtime & Installer](https://docs.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution#microsoft-edge-webview2-runtime) (due Q4 2020). It will be **your** responsibility to ensure your installer checks for and installs this separate runtime.
 * Fixed - This will require packaging the CEF binaries with your app, in the same way CefSharp does.
 
 More details are available on the [Microsoft website](https://docs.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution#microsoft-edge-webview2-runtime).
