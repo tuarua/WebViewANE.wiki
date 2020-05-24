@@ -1,15 +1,23 @@
 > Available from Version 1.7.0 
 
 The Windows Edge WebView utilises the [Modern WebView WPF](https://docs.microsoft.com/en-us/windows/communitytoolkit/controls/wpf-winforms/webview) version.
-
-It is still quite raw and doesn't have the feature set of CEF. Please consider it a beta feature.
-
 Please see [Microsoft's known issues](https://docs.microsoft.com/en-us/windows/communitytoolkit/controls/wpf-winforms/webview-known-issues) before opening an issue on the WebViewANE repo.
 
 The main benefits are:
 - support for AAC and H.264 codec
 - smaller dependency footprint (single dll of ~150KB)
 
+### WebView2
+
+Microsoft are in the process of replacing WebView with [WebView2](https://docs.microsoft.com/en-us/microsoft-edge/webview2/) (currently in preview).
+
+WebView2 will **not**, repeat **not**, use the user's Edge Chromium browser. 
+
+It will come in 2 flavours:
+* Evergreen - Will use new _WebView2 Runtime & Installer_ (due Q4 2020). It will be **your** responsibility to ensure your installer checks for and installs this separate runtime.
+* Fixed - This will require packaging the CEF binaries with your app, in the same way CefSharp does.
+
+More details are available on the [Microsoft website](https://docs.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution#microsoft-edge-webview2-runtime).
 
 ### Prerequisites
 
