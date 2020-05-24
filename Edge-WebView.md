@@ -9,7 +9,7 @@ The main benefits are:
 
 ### WebView2
 
-Microsoft are in the process of replacing WebView with [WebView2](https://docs.microsoft.com/en-us/microsoft-edge/webview2/) (currently in preview).
+Microsoft are in the process of replacing WebView with the Chromium based [WebView2](https://docs.microsoft.com/en-us/microsoft-edge/webview2/) (currently in preview).
 
 WebView2 will **not**, repeat **not**, use the user's Edge Chromium browser. 
 
