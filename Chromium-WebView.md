@@ -12,7 +12,7 @@ You will need
 Change directory into the _example-desktop-complete_ folder eg
 
 ```bash
-cd /MyMac/dev/AIR/WebViewANE/example-desktop-complete
+cd C:\MyWindows\dev\AIR\WebViewANE\example-desktop-complete
 ```
 
 Run the _"air-tools"_ command (You will need [AIR-Tools](https://github.com/tuarua/AIR-Tools/) installed)
