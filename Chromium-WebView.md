@@ -4,14 +4,27 @@ The Windows version utilises the [CefSharp WinForms](https://github.com/cefsharp
 
 You will need
 
-- PowerShell on Windows
-- AIR 30 or higher
+- AIR 30+
+- [.Net Core Runtime](https://dotnet.microsoft.com/download/dotnet-core/3.1)
+- [AIR-Tools](https://github.com/tuarua/AIR-Tools/)
 
 #### The ANE + Dependencies
-From the command line cd into /example-desktop-complete and run in PowerShell:
-```shell
-get_dependencies.ps1
+Change directory into the _example-desktop-complete_ folder eg
+
+```bash
+cd /MyMac/dev/AIR/WebViewANE/example-desktop-complete
 ```
+
+Run the _"air-tools"_ command (You will need [AIR-Tools](https://github.com/tuarua/AIR-Tools/) installed)
+
+```bash
+air-tools install
+```
+
+**NEW** This tool now: 
+
+1. Downloads the WebViewANE and dependencies.
+1. Applies all required Android Manifest, InfoAdditons and Entitlements to your app.xml. See air package.json
 
 #### C# library files Important!
 * C# and CefSharp binaries are now packaged inside the ANE. All previous versions of these **need to be deleted** from your AIRSDK if you upgrade to 2.5.0+.     
