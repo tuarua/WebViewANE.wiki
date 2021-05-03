@@ -5,6 +5,7 @@
 The Windows Edge WebView utilises the [Modern WebView WPF](https://docs.microsoft.com/en-us/windows/communitytoolkit/controls/wpf-winforms/webview) version.
 
 **This is now marked as deprecated by Microsoft and support is officially dropped.**
+**This is no longer packaged in the ANE and Settings.engine is removed as there is only the default.**
 
 ### WebView2
 
