@@ -40,4 +40,4 @@ https://support.microsoft.com/en-us/help/3151802/the-net-framework-4-6-2-web-ins
 #### Packaging for release
 It is highly recommended you package your app for release using an installer.   
 
-Please see the [win_installer](https://github.com/tuarua/WebViewANE/blob/master/win_installer/README.md) folder for an example [Inno Setup](http://www.jrsoftware.org/isinfo.php) project which handles .NET 4.6.2 and MSV2015 dependencies.
+Please see the [win_installer](https://github.com/tuarua/WebViewANE/blob/master/win_installer/README.md) folder for an example [Inno Setup](http://www.jrsoftware.org/isinfo.php) project which handles .NET 4.6.2 and MSV2019 dependencies.
