@@ -31,8 +31,8 @@ air-tools install
 
 * [FreSharp.ane](https://github.com/tuarua/FreSharp/releases) is now a required dependency for Windows. 
 
-* This ANE and CEF were built with MS Visual Studio 2015. As such your machine (and user's machines) will need to have Microsoft Visual C++ 2015 Redistributable (x86) runtime installed.
-https://www.microsoft.com/en-us/download/details.aspx?id=48145
+* This ANE and CEF were built with MS Visual Studio 2015. As such your machine (and user's machines) will need to have Microsoft Visual C++ 2019 or higher Redistributable (x86) runtime installed.
+https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0
 
 * This ANE also uses .NET 4.6.2 Framework. As such your machine (and user's machines) will need to have to have this (or greater) installed.
 https://support.microsoft.com/en-us/help/3151802/the-net-framework-4-6-2-web-installer-for-windows
